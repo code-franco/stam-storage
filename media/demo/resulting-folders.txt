@@ -1,0 +1,52 @@
+Media
+├── Gaming Clips
+│   └── Valorant
+│       ├── 2025
+│       │   └── VALORANT 2025.01.01 - 10.00.00.00.DVR.mp4
+│       └── 2026
+│           └── VALORANT 2026.11.01 - 10.00.00.00.DVR.mp4
+├── Pictures
+│   ├── Holiday
+│   │   └── beach.jpg
+│   ├── Photos
+│   │   ├── 2022
+│   │   │   └── 05 - May
+│   │   │       └── IMG_0001.JPG
+│   │   ├── 2026
+│   │   │   └── 11 - November
+│   │   │       └── IMG_0002.HEIC
+│   │   └── Undated
+│   │       └── IMG_0003.png
+│   ├── Saved Pictures
+│   │   ├── anim.gif
+│   │   ├── meme.PNG
+│   │   └── wallpaper.jpg
+│   ├── Screenshots
+│   │   ├── 2025
+│   │   │   ├── 12 - December
+│   │   │   │   └── Screenshot 2025-12-31 235959.png
+│   │   │   └── Screenshot 2025-11-11 201741.png
+│   │   ├── 2026
+│   │   │   ├── 01 - January
+│   │   │   │   └── Screenshot 2026-01-01 000001.png
+│   │   │   ├── 10 - October
+│   │   │   │   └── Screenshot 2026-10-03 060015.PNG
+│   │   │   ├── 11 - November
+│   │   │   │   ├── Screenshot 2026-11-14 085346.png
+│   │   │   │   └── Screenshot 2026-11-21 175416.png
+│   │   │   └── Screenshot 2026-06-01 062558.png
+│   │   ├── Screenshot (5).png
+│   │   ├── Screenshot 2026-11-14 085346.png
+│   │   └── Screenshot 2026-12-01 195716.png
+│   ├── Folder.jpg
+│   ├── locked.png
+│   ├── notes.txt
+│   └── pfp
+├── Screen Recordings
+│   ├── 2025
+│   │   └── Screen Recording 2025-03-03 101010.mp4
+│   └── 2026
+│       └── 12 - December
+│           └── Screen Recording 2026-12-02 221603.mp4
+└── Video Projects
+    └── montage.mp4
