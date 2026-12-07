@@ -5,41 +5,40 @@
 | Requirement | |
 |---|---|
 | **Windows** | 64-bit Windows 11 (x64). Windows 10 version 1809 or later is the intended minimum but **has not been tested**. There is no ARM64 or 32-bit version |
-| **WebView2** | The [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). It is part of Windows 11. If it is missing, Setup explains this and offers to download Microsoft's installer for it, which needs internet. Nothing is downloaded unless you agree |
+| **WebView2** | The [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). It is part of Windows 11. If it is missing, Setup explains what it would download: **Next** downloads Microsoft's installer for it (this needs internet), **Cancel** stops Setup without downloading anything |
 | **Disk space** | About 30 MB for the program. Scan results, settings and the recovery history are kept separately (see below) |
 | **Rights** | No administrator rights. STAM installs for your user account only |
 | **Drives it organizes** | Internal NTFS drives. Removable, network, FAT/exFAT and ReFS drives are not organized |
 
 ## Download and check
 
-Nothing has been released yet. The release candidate consists of two files with the same app inside:
+Download `STAM-0.10.6a6-win64-setup.exe` from the
+[0.10.6a6 release page](https://github.com/code-franco/stam-storage/releases/tag/v0.10.6a6). Before you run it:
 
-| File | Use it when |
-|---|---|
-| `STAM-<version>-win64-setup-unsigned.exe` | You want STAM installed with a Start menu entry and an uninstaller (recommended). |
-| `STAM-<version>-win64-portable-unsigned.zip` | You want to run STAM from a folder without installing it. |
+1. **Check the SHA-256.** In PowerShell:
 
-Check that the download is the published file. In PowerShell:
+   ```powershell
+   Get-FileHash .\STAM-0.10.6a6-win64-setup.exe -Algorithm SHA256
+   ```
 
-```powershell
-Get-FileHash .\STAM-<version>-win64-setup-unsigned.exe -Algorithm SHA256
-```
-
-The result must match the SHA-256 listed in the release notes. If it doesn't, don't run the file.
+   The result must be `4eba5c7f8be71f9234fb2b266e05806c8031740061dad50e7232bd09882e6b97`, as in the release's
+   `SHA256SUMS.txt` and in the [release notes](../RELEASE_NOTES.md). If it isn't, don't run the file.
+2. **Check the signature.** Right-click the file → *Properties* → *Digital Signatures*. The signer must be
+   **Franco De Leon**, and *Details* must say *This digital signature is OK*. The certificate was issued through
+   Microsoft's code-signing service (issuer: *Microsoft ID Verified CS EOC CA 03*). It is valid for only a few days,
+   as all certificates from that service are; the signature is timestamped, so it stays valid after that.
 
 ## Install
 
-1. Open the downloaded `STAM-<version>-win64-setup-unsigned.exe`.
-2. The release is **not code-signed**, so Windows SmartScreen may show *Windows protected your PC*. That warning is
-   expected for an unsigned alpha. Choose *More info*, then *Run anyway*, only if the checksum above matched. If you'd
-   rather not run unsigned software, wait for a signed release. STAM never asks you to switch off Windows
-   protections.
+1. Open `STAM-0.10.6a6-win64-setup.exe`.
+2. Windows SmartScreen may show *Windows protected your PC*. The file is signed, but the publisher is new, and
+   Windows builds trust over weeks of downloads. Choose *More info*, check that the publisher is **Franco De Leon**,
+   then *Run anyway*. If a different publisher or *Unknown publisher* is shown, don't run it. STAM never asks you to
+   switch off Windows protections.
 3. Setup installs to `%LOCALAPPDATA%\Programs\STAM`. It adds a Start menu entry, an optional desktop shortcut, and an
-   entry in *Settings → Apps → Installed apps*.
-4. Start STAM from the Start menu. It opens in its own window. You don't need Python, a browser or a terminal.
-
-**Portable ZIP:** unzip it anywhere and run `STAM.exe`. Nothing is installed. Settings and history go to the same
-data folder as an installed copy.
+   entry in *Settings → Apps → Installed apps*, which names Franco De Leon as the publisher.
+4. Start STAM from the Start menu. It shows a start-up screen, then opens in its own window. You don't need Python, a
+   browser or a terminal.
 
 ## First use
 
@@ -56,10 +55,10 @@ Download the newer Setup and run it while STAM is closed. Setup asks you to clos
 the program files and **keeps your data**: settings, scan history and the recovery history. Runs made with the
 earlier version can still be reviewed and undone.
 
-What was checked: on the developer's PC, the upgrade from 0.10.0a1 to 0.10.1a1 was done by hand. The version, the
-settings and the history were kept, and the dialogs worked. The automated installer and Setup tests last ran on
-0.10.0a1 (installing it over 0.9.0a1). They were not run for 0.10.1a1, 0.10.2a1 or 0.10.3a1, because they refuse to run
-while STAM is installed on the test PC.
+What was checked, on the developer's PC: the automated installer tests installed 0.10.6a6 over an earlier signed
+test version (0.10.6a5) and over 0.4.0a1, uninstalled it, and checked that the data was kept. The developer's own
+installation was then upgraded in place from 0.10.6a5, and the version, the publisher, the settings and the recovery
+history were checked by hand.
 
 STAM does not update itself. A new version appears only when you download and run its Setup.
 
@@ -72,4 +71,4 @@ need the history. Files that STAM organized stay where they are now.
 ## Where STAM keeps its data
 
 `%LOCALAPPDATA%\STAM` holds scan results, settings, logs and the recovery journal. All of it stays on your PC and
-nothing is uploaded. See [Privacy](PRIVACY.md).
+nothing is uploaded. See [Privacy](PRIVACY.md) and the [privacy policy](../PRIVACY_POLICY.md).

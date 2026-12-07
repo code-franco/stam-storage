@@ -2,14 +2,24 @@
 
 ## Reporting a vulnerability
 
-**A private reporting channel has not been set up yet.** Until one is listed here, don't post the details of a
-security problem anywhere public.
+Report it **privately** through GitHub: open the repository's **Security and quality** tab and choose **Report a
+vulnerability**, then **Submit report** ([direct link](https://github.com/code-franco/stam-storage/security/advisories/new);
+a GitHub account is needed). The report is not public: only you and the developer can see it.
+Don't post the details of a security problem in an issue or anywhere public. Without a GitHub account, write to
+[support@stamstorage.com](mailto:support@stamstorage.com) with "Security report" in the subject, and
+without the details at first: the developer replies and agrees with you how to send them.
 
 A good report names the STAM version, your Windows version, what an attacker could do, and the steps to reproduce
 it. Don't include your own personal files or paths. STAM is maintained by one independent developer, so there is
-no bounty and no guaranteed response time.
+no bounty and no guaranteed response time. Fixes are published as new versions.
 
-Supported versions: none yet, because nothing has been released.
+## Supported versions
+
+| Version | Supported |
+|---|---|
+| 0.10.6a6 (alpha) | yes: the only released version |
+
+There are no automatic updates. Install a newer version by running its Setup.
 
 ## How STAM is built to be safe
 
@@ -29,8 +39,10 @@ Supported versions: none yet, because nothing has been released.
   to Microsoft while the window is open ([Privacy](docs/PRIVACY.md#network)).
 - **No administrator rights.** STAM installs for your user account and doesn't change Windows security settings.
 - **Shortcuts and scripts are never run** while STAM looks at your folders.
+- **Signed releases.** The installer and `STAM.exe` are signed by **Franco De Leon** and timestamped. Check the
+  signature (Properties → Digital Signatures) and the SHA-256 in the release notes before you run a download.
 
 ## Known gaps
 
-- The release candidate is **not code-signed**, so Windows SmartScreen warns about it.
 - STAM has not had an independent security audit. The developer's own reviews and the automated tests ran on one PC.
+- The publisher is new, so Windows SmartScreen may still warn until the signature has built a reputation.

@@ -101,12 +101,12 @@ startup entries or scheduled tasks.
     checks both.
 
   The product change that came out of it: a copy of a file that only inherits its permissions now gets exactly what
-  its new folder passes on, checked before the original is removed. That change is in the later source that passed
-  CI (`1df4a91`), not in the 0.10.3a1 release candidate (`c27512f`). [Release status](STATUS.md) has the details.
+  its new folder passes on, checked before the original is removed. That change is in 0.10.6a6,
+  which was built from the exact source that passed CI. [Release status](STATUS.md) has the details.
 
 ## Honest limits
 
 Hands-on testing happened on **one Windows 11 PC**, and the automated tests ran there and on one cloud Windows
 Server machine. Other PCs, Windows 10, a clean installation, a standard user account, hard disks and screen readers
-are untested. The releases are unsigned, and there has been no independent
+are untested. Releases are signed by the publisher, and there has been no independent
 security audit. These limits are listed rather than hidden: see [FEATURES.md](FEATURES.md#known-limitations).

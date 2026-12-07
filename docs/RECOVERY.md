@@ -60,8 +60,9 @@ you can't replace.
 ## Cleanup and the Recycle Bin
 
 Cleanup hands approved files to the **Windows Recycle Bin** only. STAM never empties the Recycle Bin and never
-deletes permanently. The Recovery Center can restore those files to their original folder and name, as long as they
-are still in the Recycle Bin and the name is free.
+deletes permanently. The Recovery Center can put those files back in their original folder, as long as they are
+still in the Recycle Bin. If another file has taken the name meanwhile, the restored file gets a free name beside it,
+such as "name (2)"; nothing is replaced.
 
 How Cleanup counts space:
 

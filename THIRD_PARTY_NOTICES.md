@@ -2,7 +2,7 @@
 
 STAM includes the open-source components and assets listed below. Each one stays under its own license. The full
 license texts are shipped with the program, in its `licenses` folder (`licenses\THIRD-PARTY-NOTICES.txt` and one
-file per component), in both the installer and the portable ZIP. This list matches STAM 0.10.3a1.
+file per component). This list matches STAM 0.10.6a6.
 
 ## Included in the program
 

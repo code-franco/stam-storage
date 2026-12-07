@@ -1,6 +1,7 @@
 # What is real in these pictures
 
-Every screenshot shows the real STAM 0.10.3a1 interface, made by the release candidate's own `STAM.exe`
+Every screenshot shows the real interface of **STAM 0.10.3a1, an earlier version** than the current release
+(0.10.6a6; what changed since is in the [release notes](../RELEASE_NOTES.md)), made by that version's own `STAM.exe`
 (SHA-256 `5ad278327e844b921516d61587c758cefc665af061bf1d90b0f26c7a84d6ca6b`). None of them shows a person's files: the
 data is either generated for the capture or the app's built-in fictional demo.
 

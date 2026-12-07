@@ -1,9 +1,9 @@
-# What STAM 0.10.3a1 does, and what it does not
+# What STAM 0.10.6a6 does, and what it does not
 
-STAM is an **alpha**. Everything below is covered by automated tests on one Windows 11 Pro PC (x64), and was used
-by hand there in the previous candidate, 0.10.1a1. The hands-on recheck of 0.10.3a1 is still to be done. Nothing has
-been tested on another PC, on Windows 10, on a clean Windows installation, or under a standard user account. The
-releases are not code-signed. Details: [Release status](STATUS.md).
+STAM is an **alpha**, signed by its publisher, Franco De Leon. Everything below is covered by automated tests on
+one Windows 11 Pro PC (x64), and the installed signed program was accepted by hand there. Nothing has been tested
+on another PC, on Windows 10, on a clean Windows installation, or under a standard user account. Details:
+[Release status](STATUS.md).
 
 ## Capabilities
 
@@ -27,19 +27,35 @@ releases are not code-signed. Details: [Release status](STATUS.md).
 
 ## Known limitations
 
-- **Tested on one PC** (Windows 11 Pro 23H2, x64). The core automated tests also passed on a cloud Windows Server
-  2022 machine, for a later source commit than the release candidate; that is not a compatibility claim. Windows 10, other hardware, a clean installation and a standard
-  user account are untested. The automated tests of the 0.10.3a1 installer were not run. See
-  [Release status](STATUS.md) and the [install guide](INSTALL.md).
-- **Unsigned.** Windows SmartScreen shows a warning, and some antivirus programs are more suspicious of unsigned apps.
-- **Windows x64 only.** There is no ARM64, 32-bit or macOS version.
+STAM 0.10.6a6 is an **alpha**: an early test version, signed by its publisher, Franco De Leon.
+
+- **Tested on one PC** (Windows 11 Pro 23H2, x64), by the developer. Windows 10 (1809 or later is the intended
+  minimum), other hardware, a clean Windows installation and a standard user account are untested. There has been no
+  independent testing or security audit.
+- **Windows x64 only.** No ARM64, 32-bit or macOS version.
+- **SmartScreen may still warn.** The installer is signed, but the publisher is new and Windows builds trust over
+  weeks of downloads. Check that the warning names **Franco De Leon**.
+- **No automatic updates.** To upgrade, run the newer Setup; your settings and history are kept.
 - **Internal NTFS drives only.** Removable, network, FAT/exFAT and ReFS drives are not organized.
-- **What is left alone:** links, hard-linked files, encrypted, compressed or sparse files, cloud placeholders
-  (online-only files), files open for writing, and hidden, system or read-only files. Files with special
-  permissions that STAM cannot reproduce exactly also stay. Each one is listed with its reason.
-- **Files without an extension** and file kinds without a built-in template are listed as *not organized by this
+- **What is left where it is**, each with its reason: links and hard-linked files; encrypted, compressed or sparse
+  files; cloud placeholders (online-only files); files open for writing; hidden, system or read-only files; files
+  with special permissions STAM can't reproduce exactly.
+- **Files without an extension**, and kinds without a built-in template, are listed as *not organized by this
   version*. STAM never renames files.
-- **Recovery is conditional.** STAM can't bring back files deleted or changed outside STAM, or files on a drive that
-  failed.
-- **No automatic updates.** To upgrade, download and run the newer installer.
+- **Very long paths:** a folder whose path is longer than 260 characters is reported as unreadable in a scan and not
+  entered. Moves handle long paths.
+- **Hard links** are skipped when organizing and cleaning, but the scan doesn't detect them, so their space can be
+  counted more than once in the overview.
+- **Game recordings:** a folder you named after a game counts as strong evidence; an installed game alone never does.
+  Ambiguous names wait for your decision.
+- **Recovery is conditional and is not a backup.** STAM can't bring back files deleted or changed outside STAM, or
+  files on a drive that failed.
+- **Cleanup only uses the Recycle Bin**, and STAM never empties it. Emptying the Recycle Bin yourself makes those
+  files unrecoverable, also through STAM. Restoring from a very full Recycle Bin is slow. After a restore, Windows may
+  keep its own small record in the Recycle Bin folder; STAM leaves Windows' records alone.
+- **Reopening right after closing during a large move:** a close lets the current file finish first, which can take
+  up to about a minute. Starting STAM again in that time may show "already running but is not responding". Wait until
+  it has closed, then start it again.
 - Changes per individual run (rather than between scans) are not shown yet.
+- STAM's window is drawn by Microsoft Edge WebView2, which may connect to Microsoft; STAM's own code never connects to
+  the internet ([Privacy](PRIVACY.md#network)).

@@ -1,6 +1,7 @@
 # Privacy: what STAM reads, keeps and sends
 
-This page describes what STAM 0.10.3a1 does with your information. It covers STAM itself, not components that
+This page describes what STAM 0.10.6a6 does with your information. The publisher's commitments are in the
+[privacy policy](../PRIVACY_POLICY.md). This page covers STAM itself, not components that
 Microsoft or Windows control. It describes the software; it is not a privacy policy.
 
 ## In short

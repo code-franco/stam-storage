@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="media/readme/hero-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="media/readme/hero-light.png">
-  <img src="media/readme/hero-dark.png" width="100%" alt="STAM, Intelligent Storage Management. The Companion mascot and the STAM wordmark beside a real screenshot of the plan STAM proposes for a generated sample PC: 12 files ready to organize, 2 that need your review, 1 waiting, 4 that stay where they are and 5 already organized. Headline: See the result before anything moves.">
+  <img src="media/readme/hero-dark.png" width="100%" alt="STAM, Intelligent Storage Management. The Companion mascot and the STAM wordmark beside a real screenshot of the plan STAM 0.10.3a1 (an earlier version) proposes for a generated sample PC: 12 files ready to organize, 2 that need your review, 1 waiting, 4 that stay where they are and 5 already organized. Headline: See the result before anything moves.">
 </picture>
 
 STAM is a Windows app that sorts the files piling up on a PC, such as game clips, screenshots, photos and downloads,
@@ -9,15 +9,17 @@ into a clear structure. It shows you the result first and moves files only after
 verified, and a record is kept so a run can be undone.
 
 > [!IMPORTANT]
-> **Alpha, not released yet.** STAM 0.10.3a1 is the candidate for the first public alpha. It is for 64-bit
-> Windows 11, and it is not code-signed. Before you use it on files you can't replace, read the
-> [release status](docs/STATUS.md) and the [known limitations](docs/FEATURES.md#known-limitations).
+> **Alpha.** STAM 0.10.6a6 is the first public alpha, for 64-bit Windows 11, signed by its publisher, Franco De
+> Leon. It has been tested on one PC. Before you use it on files you can't replace, read the
+> [known limitations](docs/FEATURES.md#known-limitations).
+>
+> [Download 0.10.6a6](https://github.com/code-franco/stam-storage/releases/tag/v0.10.6a6) · [Release notes](RELEASE_NOTES.md) · [Release status](docs/STATUS.md)
 
 ## See it work
 
-<a href="media/demo/stam-demo.mp4"><img src="media/demo/stam-demo.gif" width="100%" alt="A real run of the 0.10.3a1 app on generated sample files: it looks at the folders, shows the plan, organizes, shows the results, the folders on disk and the Recovery Center, then undoes the run."></a>
+<a href="media/demo/stam-demo.mp4"><img src="media/demo/stam-demo.gif" width="100%" alt="A real run of STAM 0.10.3a1, an earlier version, on generated sample files: it looks at the folders, shows the plan, organizes, shows the results, the folders on disk and the Recovery Center, then undoes the run."></a>
 
-The 0.10.3a1 candidate on 26 generated sample files: look, plan, organize, the folders on disk, the Recovery Center
+Shown: STAM 0.10.3a1, an earlier version, on 26 generated sample files: look, plan, organize, the folders on disk, the Recovery Center
 and undo. This preview loops; the [video](media/demo/stam-demo.mp4) is 36 seconds, with no sound.
 [What is real in these pictures](media/README.md).
 
@@ -79,6 +81,7 @@ counted as deleted.
 </tr>
 </table>
 
+Screenshots: STAM 0.10.3a1, an earlier version, on generated files or its fictional demo data.
 Everything above, with its boundaries: [Features](docs/FEATURES.md).
 
 ## Built to be trusted
@@ -110,8 +113,8 @@ Everything above, with its boundaries: [Features](docs/FEATURES.md).
 
 ## Install
 
-**Nothing has been released, and there are no downloads.** The requirements below are those of the 0.10.3a1
-release candidate.
+Download `STAM-0.10.6a6-win64-setup.exe` from the [release page](https://github.com/code-franco/stam-storage/releases/tag/v0.10.6a6), check its SHA-256 and signature,
+and run it. Step by step: [Install](docs/INSTALL.md).
 
 | Requirement | |
 |---|---|
@@ -121,7 +124,7 @@ release candidate.
 | **Space** | About 30 MB for the program |
 | **Drives** | Organizes files on internal NTFS drives |
 
-[Install, upgrade and uninstall](docs/INSTALL.md)
+Also: [upgrade and uninstall](docs/INSTALL.md#upgrade).
 
 ## Engineering
 
@@ -146,15 +149,17 @@ each test, with injected faults, a mutation check of every safety mechanism, and
 | [Privacy](docs/PRIVACY.md) | What STAM reads, keeps and sends (nothing) |
 | [Install](docs/INSTALL.md) | Requirements, checksums, install, upgrade, uninstall |
 | [Release status](docs/STATUS.md) | What was tested, where, and what wasn't |
-| [Release notes](RELEASE_NOTES.md) | 0.10.3a1 |
+| [Release notes](RELEASE_NOTES.md) | 0.10.6a6 |
 | [Engineering](docs/ENGINEERING.md) | Architecture, decisions, testing |
-| [Support](SUPPORT.md), [Security](SECURITY.md) | What to include in a report, and how STAM is built to be safe. No channel is open yet |
+| [Support](SUPPORT.md), [Security](SECURITY.md) | How to report a problem or, privately, a security issue |
+| [Terms](TERMS.md), [Privacy policy](PRIVACY_POLICY.md) | The alpha terms of use, and how information is handled |
 | [Third-party notices](THIRD_PARTY_NOTICES.md) | Open-source components, fonts and icons |
 
 ## License
 
-STAM is proprietary software, intended to be free for personal use. Its source code is not public. This repository
-holds documentation and pictures only. It grants no license to the software, its name or its artwork. End-user
-terms and a privacy policy have not been published.
+STAM is proprietary software, free for personal, non-commercial use under its [alpha terms](TERMS.md).
+Redistribution, modification and rebranding are not permitted without permission. Its source code is not public.
+This repository holds documentation and pictures only. It grants no license to the software, its name or its
+artwork. [Privacy policy](PRIVACY_POLICY.md).
 
-Created by Franco, independent developer. All rights reserved.
+Created by Franco De Leon, independent developer. All rights reserved.
